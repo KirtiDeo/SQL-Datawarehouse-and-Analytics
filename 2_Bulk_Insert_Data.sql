@@ -82,6 +82,7 @@ GO
 
 /* Bulk insert data into tables */
 
+TRUNCATE TABLE bronze.crm_cust_info;
 BULK INSERT bronze.crm_cust_info
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_crm\cust_info.csv'
 WITH (
@@ -90,6 +91,7 @@ WITH (
     TABLOCK
 );
 
+TRUNCATE TABLE bronze.crm_prd_info;
 BULK INSERT bronze.crm_prd_info
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_crm\prd_info.csv'
 WITH (
@@ -98,6 +100,7 @@ WITH (
     TABLOCK
 );
 
+TRUNCATE TABLE bronze.crm_sales_details;
 BULK INSERT bronze.crm_sales_details
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_crm\sales_details.csv'
 WITH (
@@ -106,6 +109,7 @@ WITH (
     TABLOCK
 );
 
+TRUNCATE TABLE bronze.erp_cust_az12;
 BULK INSERT bronze.erp_cust_az12
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_erp\CUST_AZ12.csv'
 WITH (
@@ -114,6 +118,7 @@ WITH (
     TABLOCK
 );
 
+TRUNCATE TABLE bronze.erp_LOC_A101;
 BULK INSERT bronze.erp_LOC_A101
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_erp\LOC_A101.csv'
 WITH (
@@ -122,6 +127,7 @@ WITH (
     TABLOCK
 );
 
+TRUNCATE TABLE bronze.erp_PX_CAT_G1V2;
 BULK INSERT bronze.erp_PX_CAT_G1V2
 FROM 'C:\Z_Personal\Kirti\Career\SQL\sql-data-warehouse-project\sql-data-warehouse-project\datasets\source_erp\PX_CAT_G1V2.csv'
 WITH (
